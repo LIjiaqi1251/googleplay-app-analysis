@@ -1,0 +1,17 @@
+# Normalize text files for consistent GitHub diffs.
+* text=auto
+
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.ipynb text eol=lf
+*.csv binary
+*.twb text eol=lf
+
+*.xlsx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+
+# The current data files are below GitHub's 100 MB per-file limit.
+# Move future large datasets to Git LFS or an external download location.

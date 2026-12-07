@@ -1,0 +1,11 @@
+jupyterlab>=4.1
+ipykernel>=6.29
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+scipy>=1.12
+openpyxl>=3.1
+sympy>=1.12
+SQLAlchemy>=2.0
+PyMySQL>=1.1
+python-dotenv>=1.0
